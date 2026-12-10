@@ -23,7 +23,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
 
-     <meta name="hector-verification" content="hector-site-verification=fe2b8646bc2033c13a92648ac1e26f41" />
+     <meta name="hector-verification" content="hector-site-verification=ab1fdf37898099aac3d9c5a17d105ffc" />
       <body className={inter.className}>
         <ThemeProvider attribute="class">
           <Navbar />
